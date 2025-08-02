@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PM CRB APPLICATION SOLUTIONS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #334155;
+        }
+        .hero-section {
+            background-image: linear-gradient(to right, rgba(29, 78, 216, 0.9), rgba(59, 130, 246, 0.7)), url('img/mann.png');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-blue-700">PM CRB</a>
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex space-x-6 lg:space-x-10">
+                <a href="#services" class="text-gray-600 hover:text-blue-700 font-medium transition-colors">Services</a>
+                <a href="#repayment" class="text-gray-600 hover:text-blue-700 font-medium transition-colors">Credit Management</a>
+            </div>
+            <a href="https://www.crbfastacheck.co.ke/?gad_source=1&gad_campaignid=22826892129&gbraid=0AAAABAymmEPnH21nefS86QY9yVjCy8pmC&gclid=CjwKCAjwy7HEBhBJEiwA5hQNomTyJKsLIjs_M4vEriimKHRY0BT217MXH7HJgbG01Jmd72XJcWFeshoCU_0QAvD_BwE" class="bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors hidden md:block">Login</a>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 hover:text-blue-700 focus:outline-none">
+                <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+                <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md absolute w-full transition-all duration-300 ease-in-out transform -translate-y-full">
+            <a href="#services" class="block py-3 px-4 text-gray-800 hover:bg-gray-100 border-b border-gray-200">Services</a>
+            <a href="#repayment" class="block py-3 px-4 text-gray-800 hover:bg-gray-100 border-b border-gray-200">Credit Management</a>
+            <a href="#" class="block py-3 px-4 text-gray-800 hover:bg-gray-100">Login</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-white py-20 md:py-32 flex items-center justify-center">
+        <div class="container mx-auto text-center px-4">
+            <h1 class="text-4xl lg:text-6xl font-extrabold leading-tight mb-4">PM CRB APPLICATION SOLUTIONS</h1>
+            <p class="text-lg lg:text-xl max-w-2xl mx-auto mb-8">
+                Empowering financial stability through transparent credit information and services.
+            </p>
+            <a href="#services" class="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-colors shadow-lg">View All Services</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-blue-900">CRB Services</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service List Item 1 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 flex flex-col justify-between transition-transform transform hover:scale-105 hover:shadow-xl">
+                    <div>
+                        <h3 class="text-xl font-bold text-center mb-2">Credit Report</h3>
+                        <p class="text-center text-gray-600">
+                            Get a detailed report of your credit history from various financial institutions.
+                        </p>
+                    </div>
+                    <a href="contact.html" class="block text-center mt-6 bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors">View Report &rarr;</a>
+                </div>
+                <!-- Service List Item 2 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 flex flex-col justify-between transition-transform transform hover:scale-105 hover:shadow-xl">
+                    <div>
+                        <h3 class="text-xl font-bold text-center mb-2">Credit Score</h3>
+                        <p class="text-center text-gray-600">
+                            Check and monitor your credit score to understand your creditworthiness.
+                        </p>
+                    </div>
+                    <a href="contact.html" class="block text-center mt-6 bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors">Check Score &rarr;</a>
+                </div>
+                <!-- Service List Item 3 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 flex flex-col justify-between transition-transform transform hover:scale-105 hover:shadow-xl">
+                    <div>
+                        <h3 class="text-xl font-bold text-center mb-2">Clearance Certificate</h3>
+                        <p class="text-center text-gray-600">
+                            Apply for an official CRB clearance certificate for employment or loan applications.
+                        </p>
+                    </div>
+                    <a href="contact.html" class="block text-center mt-6 bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors">Apply Now &rarr;</a>
+                </div>
+                <!-- Service List Item 4 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 flex flex-col justify-between transition-transform transform hover:scale-105 hover:shadow-xl">
+                    <div>
+                        <h3 class="text-xl font-bold text-center mb-2">Credit Repair</h3>
+                        <p class="text-center text-gray-600">
+                            Get advice and tools to help you improve your credit rating over time.
+                        </p>
+                    </div>
+                    <a href="contact.html" class="block text-center mt-6 bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors">Learn More &rarr;</a>
+                </div>
+                <!-- Service List Item 5 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 flex flex-col justify-between transition-transform transform hover:scale-105 hover:shadow-xl">
+                    <div>
+                        <h3 class="text-xl font-bold text-center mb-2">Dispute Resolution</h3>
+                        <p class="text-center text-gray-600">
+                            Easily file a dispute for any inaccurate information on your credit report.
+                        </p>
+                    </div>
+                    <a href="contact.html" class="block text-center mt-6 bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors">File a Dispute &rarr;</a>
+                </div>
+                <!-- Service List Item 6 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 flex flex-col justify-between transition-transform transform hover:scale-105 hover:shadow-xl">
+                    <div>
+                        <h3 class="text-xl font-bold text-center mb-2">Business Solutions</h3>
+                        <p class="text-center text-gray-600">
+                            Access tailored solutions for businesses to manage risk and verify customer creditworthiness.
+                        </p>
+                    </div>
+                    <a href="contact.html" class="block text-center mt-6 bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors">Contact Sales &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credit Management Section -->
+    <section id="repayment" class="py-16 bg-white">
+        <div class="container mx-auto px-4 flex flex-col lg:flex-row items-center justify-between gap-12">
+            <div class="lg:w-1/2">
+                <h2 class="text-3xl font-bold mb-4 text-blue-900">Effective Credit Management</h2>
+                <p class="text-gray-600 mb-6">
+                    Managing your credit effectively is key to a healthy financial future. We provide tools and resources to help you monitor and improve your credit history.
+                </p>
+                <ul class="space-y-4 text-gray-700">
+                    <li class="flex items-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        Easy-to-use online portal to track your credit report.
+                    </li>
+                    <li class="flex items-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        Resources to help you understand and improve your credit score.
+                    </li>
+                    <li class="flex items-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        Guidance on how to maintain a positive credit history.
+                    </li>
+                </ul>
+                <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                    <a href="#" class="bg-blue-600 text-white text-center px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition-colors shadow-md">Start Managing Your Credit</a>
+                    <a href="#" class="bg-gray-200 text-gray-800 text-center px-8 py-3 rounded-full font-semibold hover:bg-gray-300 transition-colors shadow-md">View FAQs</a>
+                </div>
+            </div>
+            <div class="lg:w-1/2">
+                <img src="https://placehold.co/600x400/e2e8f0/475569?text=Credit+Management" alt="Credit management illustration" class="rounded-xl shadow-xl w-full">
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="py-20 bg-blue-700 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">Ready to Access Your Credit Report?</h2>
+            <p class="text-lg mb-8 max-w-2xl mx-auto">
+                Our online portal is the gateway to all our services. Get your credit report, check your score, or apply for a clearance certificate with ease.
+            </p>
+            <a href="https://www.crbfastacheck.co.ke/?gad_source=1&gad_campaignid=22826892129&gbraid=0AAAABAymmEPnH21nefS86QY9yVjCy8pmC&gclid=CjwKCAjwy7HEBhBJEiwA5hQNomTyJKsLIjs_M4vEriimKHRY0BT217MXH7HJgbG01Jmd72XJcWFeshoCU_0QAvD_BwE" class="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-colors shadow-lg">Access the CRB Portal</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="container mx-auto px-4 grid md:grid-cols-4 gap-8">
+            <div>
+                <h3 class="text-xl font-bold mb-4 text-white">PM CRB</h3>
+                <p>Empowering financial health through transparent and reliable credit information.</p>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold mb-4 text-white">Quick Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="#services" class="hover:text-blue-500 transition-colors">Services</a></li>
+                    <li><a href="#repayment" class="hover:text-blue-500 transition-colors">Credit Management</a></li>
+                    <li><a href="#" class="hover:text-blue-500 transition-colors">FAQs</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold mb-4 text-white">Contact Us</h3>
+                <p>Nairobi, Kenya</p>
+                <p>info@crb.co.ke</p>
+                <p>+254 711 052 000</p>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold mb-4 text-white">Follow Us</h3>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-blue-500 transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.671 1.624 4.846 4.849.058 1.265.069 1.645.069 4.854 0 3.205-.012 3.584-.069 4.849-.175 3.225-1.624 4.671-4.85 4.846-1.266.058-1.644.069-4.854.069-3.205 0-3.584-.012-4.849-.069-3.225-.175-4.671-1.624-4.846-4.849-.058-1.265-.069-1.644-.069-4.854 0-3.205.012-3.584.069-4.849.175-3.225 1.624-4.671 4.849-4.846 1.266-.058 1.645-.069 4.854-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.225.195-5.383 2.05-5.578 5.578-.058 1.28-.072 1.687-.072 4.947 0 3.259.014 3.667.072 4.947.195 4.225 2.05 5.383 5.578 5.578 1.28.058 1.687.072 4.947.072 3.259 0 3.667-.014 4.947-.072 4.225-.195 5.383-2.05 5.578-5.578.058-1.28.072-1.687.072-4.947 0-3.259-.014-3.667-.072-4.947-.195-4.225-2.05-5.383-5.578-5.578-1.28-.058-1.687-.072-4.947-.072zM12 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z"/></svg>
+                    </a>
+                    <a href="#" class="hover:text-blue-500 transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M22.25 4.837c-.779.346-1.62.58-2.48.683.897-.537 1.588-1.387 1.916-2.396-.84.498-1.768.86-2.756 1.054-2.597-2.671-6.903-1.042-8.243 2.502-3.87-1.95-6.79-4.885-8.924-8.917C1.492 4.544.975 6.126.975 7.828c0 3.425 1.758 6.444 4.444 8.24-1.636-.051-3.176-.5-4.526-1.246v.056c0 4.84 3.45 8.877 8.016 9.805-1.57.428-3.232.656-4.954.656-.632 0-1.248-.041-1.85-.121.905 5.568 5.73 9.638 11.28 9.75-4.29 3.364-9.715 5.378-15.656 5.378-.962 0-1.906-.056-2.835-.164C.893 23.518 7.391 26 14.8 26c11.082 0 17.15-9.15 17.15-17.15 0-.261-.006-.52-.019-.779.808-.585 1.5-1.314 2.05-2.148z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+            <p>&copy; 2024 PM CRB. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const closeIcon = document.getElementById('close-icon');
+
+            mobileMenuButton.addEventListener('click', () => {
+                // Toggle the 'hidden' class on the menu
+                mobileMenu.classList.toggle('hidden');
+                // Toggle the transform classes for the slide animation
+                mobileMenu.classList.toggle('-translate-y-full');
+                
+                // Toggle the menu and close icons
+                menuIcon.classList.toggle('hidden');
+                closeIcon.classList.toggle('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
